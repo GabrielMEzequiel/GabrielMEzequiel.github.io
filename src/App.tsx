@@ -32,7 +32,7 @@ export default function App() {
 
         <div className="socials">
           <a
-            href="https://github.com/SEU_USUARIO"
+            href="https://github.com/GabrielMEzequiel"
             target="_blank"
             rel="noreferrer"
           >
@@ -40,7 +40,7 @@ export default function App() {
           </a>
 
           <a
-            href="https://linkedin.com/in/SEU_USUARIO"
+            href="https://www.linkedin.com/in/gabriel-martins-ezequiel"
             target="_blank"
             rel="noreferrer"
           >
